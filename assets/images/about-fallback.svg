@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8F5E9"/>
+      <stop offset="100%" stop-color="#FAF7F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="270" r="145" fill="#2E7D32" opacity="0.12"/>
+  <ellipse cx="400" cy="390" rx="190" ry="26" fill="#2E7D32" opacity="0.15"/>
+  <path d="M260 330 C260 245 320 195 400 195 C480 195 540 245 540 330 Z" fill="#2E7D32"/>
+  <circle cx="400" cy="175" r="20" fill="#F57C00"/>
+  <rect x="235" y="344" width="330" height="22" rx="11" fill="#F57C00"/>
+  <text x="400" y="455" text-anchor="middle" font-family="Poppins, sans-serif" font-size="26" font-weight="700" fill="#1B5E20">Dapur Higienis &amp; Profesional</text>
+  <text x="400" y="492" text-anchor="middle" font-family="Poppins, sans-serif" font-size="18" fill="#52606D">Katering Selera Nusantara</text>
+</svg>

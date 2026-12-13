@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#E8F5E9"/>
+  <rect x="240" y="190" width="320" height="190" rx="18" fill="#FFFFFF" stroke="#2E7D32" stroke-width="8"/>
+  <line x1="400" y1="190" x2="400" y2="380" stroke="#E5E0D5" stroke-width="4"/>
+  <line x1="240" y1="285" x2="560" y2="285" stroke="#E5E0D5" stroke-width="4"/>
+  <circle cx="320" cy="238" r="32" fill="#F57C00"/>
+  <circle cx="480" cy="238" r="32" fill="#2E7D32"/>
+  <circle cx="320" cy="332" r="30" fill="#FFA726"/>
+  <circle cx="480" cy="332" r="30" fill="#66BB6A"/>
+  <text x="400" y="470" text-anchor="middle" font-family="Poppins, sans-serif" font-size="26" font-weight="700" fill="#1B5E20">Nasi Box Katering Kantor</text>
+</svg>

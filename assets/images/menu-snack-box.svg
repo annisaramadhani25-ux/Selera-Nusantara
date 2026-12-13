@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FFF3E0"/>
+  <rect x="230" y="185" width="340" height="200" rx="22" fill="#FFFFFF" stroke="#2E7D32" stroke-width="8"/>
+  <circle cx="320" cy="260" r="36" fill="#F57C00"/>
+  <rect x="380" y="230" width="140" height="60" rx="14" fill="#2E7D32"/>
+  <rect x="280" y="310" width="240" height="44" rx="14" fill="#FFA726"/>
+  <text x="400" y="470" text-anchor="middle" font-family="Poppins, sans-serif" font-size="26" font-weight="700" fill="#1B5E20">Snack Box Nusantara</text>
+</svg>

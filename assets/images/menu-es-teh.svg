@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#E8F5E9"/>
+  <polygon points="325,175 475,175 450,385 350,385" fill="#F57C00" opacity="0.88"/>
+  <rect x="315" y="160" width="170" height="16" rx="8" fill="#2E7D32"/>
+  <line x1="420" y1="105" x2="395" y2="290" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <rect x="355" y="205" width="36" height="36" rx="6" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="405" y="235" width="34" height="34" rx="6" fill="#FFFFFF" opacity="0.55"/>
+  <text x="400" y="470" text-anchor="middle" font-family="Poppins, sans-serif" font-size="26" font-weight="700" fill="#1B5E20">Es Teh Manis Segar</text>
+</svg>

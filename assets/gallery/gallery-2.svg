@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#FAF7F0"/>
+  <ellipse cx="400" cy="365" rx="185" ry="48" fill="#2E7D32"/>
+  <polygon points="400,145 290,355 510,355" fill="#FFA726"/>
+  <circle cx="315" cy="350" r="24" fill="#F57C00"/>
+  <circle cx="485" cy="350" r="24" fill="#F57C00"/>
+  <text x="400" y="480" text-anchor="middle" font-family="Poppins, sans-serif" font-size="26" font-weight="700" fill="#1B5E20">Nasi Tumpeng Nusantara</text>
+</svg>
