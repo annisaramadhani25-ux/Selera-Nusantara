@@ -242,10 +242,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url('../assets/images/hero-catering.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background-color: #2E7D32;
   color: #FFFFFF;
   padding: 96px 0;
 }
@@ -873,7 +870,7 @@ a {
   border-color: #1EBE5D;
   color: #06210F;
   transform: translateY(-2px);
-  box-shadow: 0 8px 18px rgba(37, 211, 102, 0.35);
+  box-shadow: 0 8px 18px rgba(192, 186, 26, 0.35);
 }
 
 .footer-section {
